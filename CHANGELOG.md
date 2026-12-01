@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.16 - 2026-12-01
+
+A routine update of the programs the radio is built on, nothing else changes:
+
+- go-librespot (the Spotify engine) 0.10.7, was 0.10.6.
+
 ## 1.7.15 - 2026-11-22
 
 - The light at power-on is green now instead of red, then it blends into the
