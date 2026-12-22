@@ -30,8 +30,8 @@ DRY=0
 # (scripts/release/build_release.py reads these too, for the release's bin/.)
 GLR_VERSION=v0.10.8
 GLR_SHA256=eb479598e2fc42654c10541621bb4762d20f3af751d9fe528836b63faa0a6444
-DENO_VERSION=v2.9.8
-DENO_SHA256=d49596c20b9788cf8f5d8ddf644103d4bde56ed239753f0bdb92ba9361d51905
+DENO_VERSION=v2.9.9
+DENO_SHA256=038787cef2029b4c8260abfea17bbfd7b7af2d62e023d4d629d0006848c36df1
 # yt-dlp is deliberately NOT pinned: YouTube breaks old versions within weeks.
 # scripts/bootstrap.sh sets it up (user ytdlp, scripts/hasler-ytdlp-update).
 

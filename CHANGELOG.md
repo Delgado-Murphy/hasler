@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.17 - 2026-12-22
+
+A routine update of the programs the radio is built on, nothing else changes:
+
+- Deno (the JavaScript runtime yt-dlp uses for YouTube) 2.9.9, was 2.9.8.
+
 ## 1.7.16 - 2026-12-01
 
 A routine update of the programs the radio is built on, nothing else changes:
