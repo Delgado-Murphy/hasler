@@ -1,3 +1,3 @@
 """haslerd - panel daemon for vintage radio cabinets running moOde Audio."""
 
-__version__ = "1.7.17"
+__version__ = "1.7.18"
